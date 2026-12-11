@@ -1,6 +1,6 @@
 # piano-score-library
 
-An agent skill (Claude Code and other [skills](https://skills.sh)-compatible agents) for keeping a folder of piano sheet music tidy: one naming rule, a few flat category folders, a reversible move log, and a careful IMSLP download flow.
+An agent skill for [skills](https://skills.sh)-compatible agents for keeping a folder of piano sheet music tidy: one naming rule, a few flat category folders, a reversible move log, and a careful IMSLP download flow.
 
 The agent finds a work through the IMSLP API, picks an edition by completeness, publisher and download count, gets the PDF link through a real browser (accepting the disclaimer and waiting out the countdown the normal way), checks the PDF against IMSLP's page count, and files it under a name like:
 
